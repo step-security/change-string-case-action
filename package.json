@@ -1,6 +1,9 @@
 {
-  "name": "change-string-case-action",
-  "version": "1.0.0",
+  "name": "@step-security/change-string-case-action",
+  "private": true,
+  "author": "step-security",
+  "publisher": "step-security",
+  "version": "8.0.0",
   "description": "String case manipulation action for Github",
   "main": "index.js",
   "scripts": {
@@ -11,9 +14,21 @@
   "license": "ISC",
   "dependencies": {
     "@actions/core": "^2.0.3",
-    "axios": "^1.19.0"
+    "axios": "^1.22.0"
   },
   "devDependencies": {
     "@vercel/ncc": "^0.44.1"
+  },
+  "homepage": "https://github.com/step-security/change-string-case-action#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/step-security/change-string-case-action.git"
+  },
+  "bugs": {
+    "url": "https://github.com/step-security/change-string-case-action/issues"
+  },
+  "engines": {
+    "node": ">=24",
+    "npm": ">=11"
   }
 }

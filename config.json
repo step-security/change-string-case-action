@@ -5,8 +5,8 @@
   "action_type": "node",
   "upstream": {
     "repository": "ASzc/change-string-case-action",
-    "synced_tag": "v6",
-    "synced_commit": "d0603cd0a7dd490be678164909f65c7737470a7f",
+    "synced_tag": "v8",
+    "synced_commit": "ecd1412d078f2e06e9eedcbaa6fcd988151c3f82",
     "archived": false
   },
   "build": {
