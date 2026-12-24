@@ -1,6 +1,10 @@
+<<<<<<< 0164b0979cfc2ef26186c27c0fd3698a7691ce0a
 const core = require("@actions/core");
 const axios = require("axios");
 const fs = require("fs");
+=======
+const core = require('@actions/core');
+>>>>>>> 87505a4ef346fac69f8484b3912fd489fea388f3
 
 (async () => {
   try {
