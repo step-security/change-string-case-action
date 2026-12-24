@@ -17,7 +17,7 @@
     "axios": "^1.22.0"
   },
   "devDependencies": {
-    "@vercel/ncc": "^0.44.1"
+    "@vercel/ncc": "^0.45.1"
   },
   "homepage": "https://github.com/step-security/change-string-case-action#readme",
   "repository": {
