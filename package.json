@@ -3,7 +3,7 @@
   "private": true,
   "author": "step-security",
   "publisher": "step-security",
-  "version": "1.0.0",
+  "version": "8.0.0",
   "description": "String case manipulation action for Github",
   "main": "index.js",
   "scripts": {
